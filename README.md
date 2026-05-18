@@ -81,7 +81,7 @@ keeps them consistent across runs so the agent is graded fairly.
 ## Repo + demo
 
 - Code: https://github.com/MukundaKatta/protocol-sift-agent
-- Cloud Run: pinned after deploy
-- Demo video (YouTube unlisted): pinned after upload
+- Cloud Run: https://protocol-sift-agent-1029931682737.us-central1.run.app
+- Demo video (YouTube unlisted): https://youtu.be/bcPKeo6DPXM
 
 Apache 2.0. Built standalone during the FIND EVIL contest period.

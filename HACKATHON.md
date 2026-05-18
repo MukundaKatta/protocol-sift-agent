@@ -43,5 +43,5 @@ protocol-sift, streamlit, google-cloud-run, apache-2
 
 ## Try it out
 - Code repo: https://github.com/MukundaKatta/protocol-sift-agent
-- Live demo (Cloud Run): pinned after deploy
-- Demo video (YouTube unlisted): pinned after upload
+- Live demo (Cloud Run): https://protocol-sift-agent-1029931682737.us-central1.run.app
+- Demo video (YouTube unlisted): https://youtu.be/bcPKeo6DPXM
